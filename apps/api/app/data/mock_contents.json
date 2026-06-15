@@ -1,0 +1,264 @@
+{
+  "contents": [
+    {
+      "content_id": "M0-C1",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Fundamentos de Producto",
+      "classroom_coursework_id": "cw-001",
+      "form_id": "form-m0-c1",
+      "release_date": "2026-01-10T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C2",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Outcome VS Output",
+      "classroom_coursework_id": "cw-002",
+      "form_id": "form-m0-c2",
+      "release_date": "2026-01-12T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C3",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Equipos de producto y trabajo en triada",
+      "classroom_coursework_id": "cw-003",
+      "form_id": "form-m0-c3",
+      "release_date": "2026-01-15T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C4",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Ciclo de vida de un producto",
+      "classroom_coursework_id": "cw-004",
+      "form_id": "form-m0-c4",
+      "release_date": "2026-01-18T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C5",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Vision de Producto",
+      "classroom_coursework_id": "cw-005",
+      "form_id": "form-m0-c5",
+      "release_date": "2026-01-21T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C6",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Estrategia de Productos",
+      "classroom_coursework_id": "cw-006",
+      "form_id": "form-m0-c6",
+      "release_date": "2026-01-24T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C7",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Gestion de Stakeholders",
+      "classroom_coursework_id": "cw-007",
+      "form_id": "form-m0-c7",
+      "release_date": "2026-01-27T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M0-C8",
+      "module_id": "0",
+      "module_name": "Modulo 0",
+      "content_name": "Introduccion a Discovery",
+      "classroom_coursework_id": "cw-008",
+      "form_id": "form-m0-c8",
+      "release_date": "2026-01-30T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M1-C1",
+      "module_id": "1",
+      "module_name": "Modulo 1",
+      "content_name": "Introduccion AI-PDLC con Helix IA",
+      "classroom_coursework_id": "cw-009",
+      "form_id": "form-m1-c1",
+      "release_date": "2026-02-05T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M1-C2",
+      "module_id": "1",
+      "module_name": "Modulo 1",
+      "content_name": "01. Comprension del problema y el contexto",
+      "classroom_coursework_id": "cw-010",
+      "form_id": "form-m1-c2",
+      "release_date": "2026-02-12T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M1-C3",
+      "module_id": "1",
+      "module_name": "Modulo 1",
+      "content_name": "02. Cuantificacion del impacto y definicion de hipotesis",
+      "classroom_coursework_id": "cw-011",
+      "form_id": "form-m1-c3",
+      "release_date": "2026-02-19T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M2-C1",
+      "module_id": "2",
+      "module_name": "Modulo 2",
+      "content_name": "Descubrir necesidades del usuario y senales de mercado",
+      "classroom_coursework_id": "cw-012",
+      "form_id": "form-m2-c1",
+      "release_date": "2026-02-26T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M2-C2",
+      "module_id": "2",
+      "module_name": "Modulo 2",
+      "content_name": "Del Problema a la Decision",
+      "classroom_coursework_id": "cw-013",
+      "form_id": "form-m2-c2",
+      "release_date": "2026-03-02T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M2-C3",
+      "module_id": "2",
+      "module_name": "Modulo 2",
+      "content_name": "Disenar la Propuesta de Valor",
+      "classroom_coursework_id": "cw-014",
+      "form_id": "form-m2-c3",
+      "release_date": "2026-03-06T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M2-C4",
+      "module_id": "2",
+      "module_name": "Modulo 2",
+      "content_name": "Como escribir el PR-FAQ",
+      "classroom_coursework_id": "cw-015",
+      "form_id": "form-m2-c4",
+      "release_date": "2026-03-09T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C1",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "Que es Define & Viability y por que existe?",
+      "classroom_coursework_id": "cw-016",
+      "form_id": "form-m3-c1",
+      "release_date": "2026-03-13T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C2",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "Valor, viabilidad y priorizacion de portafolio",
+      "classroom_coursework_id": "cw-017",
+      "form_id": "form-m3-c2",
+      "release_date": "2026-03-17T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C3",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "Riesgos, Assumption Mapping y Trade-offs",
+      "classroom_coursework_id": "cw-018",
+      "form_id": "form-m3-c3",
+      "release_date": "2026-03-21T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C4",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "MVP, MMP, Alcance y Future State Journey",
+      "classroom_coursework_id": "cw-019",
+      "form_id": "form-m3-c4",
+      "release_date": "2026-03-24T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C5",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "Lean Inception",
+      "classroom_coursework_id": "cw-020",
+      "form_id": "form-m3-c5",
+      "release_date": "2026-03-27T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C6",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "User Story Mapping - V1.0",
+      "classroom_coursework_id": "cw-021",
+      "form_id": "form-m3-c6",
+      "release_date": "2026-03-30T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C7",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "Escalabilidad transversal: feature, capability o plataforma",
+      "classroom_coursework_id": "cw-022",
+      "form_id": "form-m3-c7",
+      "release_date": "2026-04-02T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M3-C8",
+      "module_id": "3",
+      "module_name": "Modulo 3",
+      "content_name": "Requerimientos macro, Roadmap y PRD como artefactos de decision",
+      "classroom_coursework_id": "cw-023",
+      "form_id": "form-m3-c8",
+      "release_date": "2026-04-05T09:00:00",
+      "is_released": true
+    },
+    {
+      "content_id": "M4-C1",
+      "module_id": "4",
+      "module_name": "Modulo 4",
+      "content_name": "Contenido por confirmar",
+      "classroom_coursework_id": "cw-024",
+      "form_id": "form-m4-c1",
+      "release_date": "2026-07-01T09:00:00",
+      "is_released": false
+    },
+    {
+      "content_id": "M5-C1",
+      "module_id": "5",
+      "module_name": "Modulo 5",
+      "content_name": "Contenido por confirmar",
+      "classroom_coursework_id": "cw-025",
+      "form_id": "form-m5-c1",
+      "release_date": "2026-07-15T09:00:00",
+      "is_released": false
+    },
+    {
+      "content_id": "M6-C1",
+      "module_id": "6",
+      "module_name": "Modulo 6",
+      "content_name": "Contenido por confirmar",
+      "classroom_coursework_id": "cw-026",
+      "form_id": "form-m6-c1",
+      "release_date": "2026-08-01T09:00:00",
+      "is_released": false
+    }
+  ]
+}

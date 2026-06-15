@@ -1,0 +1,16 @@
+course_id: pm-academy-classroom
+course_name: PM Academy
+modules:
+  - module_id: "0"
+    module_name: "Modulo 0 - Onboarding"
+    contents:
+      - content_id: "M0-C1"
+        classroom_coursework_id: "cw-001"
+        form_id: "form-m0-c1"
+  - module_id: "1"
+    module_name: "Modulo 1 - Product Mindset"
+    contents:
+      - content_id: "M1-C1"
+        classroom_coursework_id: "cw-002"
+        form_id: "form-m1-c1"
+

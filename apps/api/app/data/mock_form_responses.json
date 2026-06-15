@@ -1,0 +1,214 @@
+{
+  "content_rules": [
+    {
+      "content_id": "M0-C1",
+      "completion_rate": 0.92,
+      "average_score": 86,
+      "score_spread": 10,
+      "average_utility_rating": 4.5,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C2",
+      "completion_rate": 0.9,
+      "average_score": 84,
+      "score_spread": 11,
+      "average_utility_rating": 4.4,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C3",
+      "completion_rate": 0.89,
+      "average_score": 85,
+      "score_spread": 10,
+      "average_utility_rating": 4.5,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C4",
+      "completion_rate": 0.88,
+      "average_score": 84,
+      "score_spread": 10,
+      "average_utility_rating": 4.4,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C5",
+      "completion_rate": 0.86,
+      "average_score": 83,
+      "score_spread": 11,
+      "average_utility_rating": 4.3,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C6",
+      "completion_rate": 0.84,
+      "average_score": 82,
+      "score_spread": 11,
+      "average_utility_rating": 4.2,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C7",
+      "completion_rate": 0.82,
+      "average_score": 81,
+      "score_spread": 12,
+      "average_utility_rating": 4.2,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M0-C8",
+      "completion_rate": 0.8,
+      "average_score": 80,
+      "score_spread": 12,
+      "average_utility_rating": 4.1,
+      "feedback_bank": "onboarding"
+    },
+    {
+      "content_id": "M1-C1",
+      "completion_rate": 0.79,
+      "average_score": 81,
+      "score_spread": 12,
+      "average_utility_rating": 4.2,
+      "feedback_bank": "mindset"
+    },
+    {
+      "content_id": "M1-C2",
+      "completion_rate": 0.74,
+      "average_score": 79,
+      "score_spread": 13,
+      "average_utility_rating": 4.1,
+      "feedback_bank": "mindset"
+    },
+    {
+      "content_id": "M1-C3",
+      "completion_rate": 0.71,
+      "average_score": 78,
+      "score_spread": 13,
+      "average_utility_rating": 4.0,
+      "feedback_bank": "mindset"
+    },
+    {
+      "content_id": "M2-C1",
+      "completion_rate": 0.68,
+      "average_score": 78,
+      "score_spread": 13,
+      "average_utility_rating": 4.1,
+      "feedback_bank": "discovery"
+    },
+    {
+      "content_id": "M2-C2",
+      "completion_rate": 0.66,
+      "average_score": 77,
+      "score_spread": 13,
+      "average_utility_rating": 4.0,
+      "feedback_bank": "discovery"
+    },
+    {
+      "content_id": "M2-C3",
+      "completion_rate": 0.64,
+      "average_score": 76,
+      "score_spread": 14,
+      "average_utility_rating": 3.9,
+      "feedback_bank": "discovery"
+    },
+    {
+      "content_id": "M2-C4",
+      "completion_rate": 0.62,
+      "average_score": 75,
+      "score_spread": 14,
+      "average_utility_rating": 3.9,
+      "feedback_bank": "discovery"
+    },
+    {
+      "content_id": "M3-C1",
+      "completion_rate": 0.6,
+      "average_score": 76,
+      "score_spread": 15,
+      "average_utility_rating": 4.0,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C2",
+      "completion_rate": 0.58,
+      "average_score": 75,
+      "score_spread": 15,
+      "average_utility_rating": 3.9,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C3",
+      "completion_rate": 0.56,
+      "average_score": 74,
+      "score_spread": 15,
+      "average_utility_rating": 3.9,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C4",
+      "completion_rate": 0.55,
+      "average_score": 74,
+      "score_spread": 15,
+      "average_utility_rating": 3.8,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C5",
+      "completion_rate": 0.53,
+      "average_score": 73,
+      "score_spread": 15,
+      "average_utility_rating": 3.8,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C6",
+      "completion_rate": 0.51,
+      "average_score": 72,
+      "score_spread": 16,
+      "average_utility_rating": 3.8,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C7",
+      "completion_rate": 0.62,
+      "average_score": 71,
+      "score_spread": 16,
+      "average_utility_rating": 3.7,
+      "feedback_bank": "delivery"
+    },
+    {
+      "content_id": "M3-C8",
+      "completion_rate": 0.48,
+      "average_score": 70,
+      "score_spread": 16,
+      "average_utility_rating": 3.7,
+      "feedback_bank": "delivery"
+    }
+  ],
+  "feedback_banks": {
+    "onboarding": [
+      "Me ayudo a entender mejor la ruta de aprendizaje y como aplicar el contenido",
+      "El notebook me ordeno ideas que luego pude aterrizar con el formulario",
+      "Ahora tengo mas claro como conectar el contenido con decisiones reales del rol",
+      "Buen nivel de claridad para partir con un lenguaje comun de producto"
+    ],
+    "mindset": [
+      "Voy a priorizar conversaciones con mas foco en problema y no solo en solicitud",
+      "Me sirvio para cuestionar decisiones que estaba tomando por inercia",
+      "Aplicare este enfoque en mis proximas definiciones con stakeholders",
+      "El contenido me dio mejores argumentos para discutir valor y trade offs"
+    ],
+    "discovery": [
+      "Voy a formular hipotesis mas concretas antes de pedir desarrollo",
+      "Me ayudo a ordenar como validar supuestos con menos friccion",
+      "El contenido conecta bien discovery con decisiones operativas del dia a dia",
+      "Necesitaria mas ejemplos, pero igual me sirvio para replantear experimentos"
+    ],
+    "delivery": [
+      "Ahora tengo una forma mas clara de estructurar decisiones de alcance y roadmap",
+      "Me llevo mejores herramientas para conversar trade-offs con stakeholders",
+      "Este bloque me ayudo a aterrizar artefactos de decision en el trabajo diario",
+      "Veo mejor la relacion entre definicion, viabilidad y ejecucion"
+    ]
+  }
+}

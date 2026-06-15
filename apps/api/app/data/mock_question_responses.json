@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question_text": "Comprension del concepto central",
+      "points_possible": 4
+    },
+    {
+      "question_id": "Q2",
+      "question_text": "Aplicacion del contenido al contexto de trabajo",
+      "points_possible": 3
+    },
+    {
+      "question_id": "Q3",
+      "question_text": "Uso del notebook LM como apoyo a la decision",
+      "points_possible": 3
+    }
+  ]
+}
+

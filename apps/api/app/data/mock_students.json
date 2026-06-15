@@ -1,0 +1,18 @@
+{
+  "course_id": "pm-academy-classroom",
+  "created_at": "2026-01-06T09:00:00",
+  "updated_at": "2026-06-10T12:00:00",
+  "students_by_area": {
+    "eCargo": 24,
+    "Passenger": 32,
+    "eLoyalty": 18,
+    "Aircraft - eMantto": 22,
+    "Aircraft - Ops": 26,
+    "Aircraft - Airports": 20,
+    "Accelerators Tech": 28,
+    "Accelerators ADO": 20,
+    "Accelerators Cyber": 16,
+    "Accelerators DCA": 18
+  }
+}
+
